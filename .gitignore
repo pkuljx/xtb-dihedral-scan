@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+# scan outputs
+dihedral_scan_out/
+xtb_work/
+xtbscan.log
+xtbopt.xyz
+xtbopt.log
+xtbrestart
+xtbtopo.mol
+charges
+wbo
+.xtboptok
+*.engrad
